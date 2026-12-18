@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "smokebreak:dried_herb"
+    }
+  ],
+  "result": {
+    "item": "smokebreak:joint",
+    "count": 1
+  }
+}

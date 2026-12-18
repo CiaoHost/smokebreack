@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "smokebreak:item/lighter"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "smokebreak:anim": 1
+      },
+      "model": "smokebreak:item/lighter_open"
+    },
+    {
+      "predicate": {
+        "smokebreak:anim": 2
+      },
+      "model": "smokebreak:item/lighter_flame"
+    }
+  ]
+}

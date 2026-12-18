@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "smokebreak:cigarette_butt"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:wheat_seeds"
+    }
+  ],
+  "result": {
+    "item": "smokebreak:gallone",
+    "count": 1
+  }
+}

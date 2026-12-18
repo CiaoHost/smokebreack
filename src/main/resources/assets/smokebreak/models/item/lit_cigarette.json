@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "smokebreak:item/lit_cigarette"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "damage": 0.4
+      },
+      "model": "smokebreak:item/lit_cigarette_medium"
+    },
+    {
+      "predicate": {
+        "damage": 0.75
+      },
+      "model": "smokebreak:item/lit_cigarette_short"
+    }
+  ]
+}
